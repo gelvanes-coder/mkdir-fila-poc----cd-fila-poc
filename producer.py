@@ -1,8 +1,4 @@
-#Deve gerar tarefas utilizando um contador incremental 
-#cada tarefa deve ter um ID unico e conteudo 
-#deve chamar a função enqueue() para enviar tarefas para a fila
-#deve adicionar um pequeno atraso as tarefas 
-#Deve imprimir logs informando quando cada tarefa for concluida 
+#SETOR RESPONSÁVEL PELA ADIÇÃO DE NOVOS ITÉNS AO SISTEMA 
 from queue_store import taskDeque
 
 def add_task(task):
