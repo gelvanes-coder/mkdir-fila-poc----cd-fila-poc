@@ -1,6 +1,6 @@
 import threading
 import tkinter as tk
-from worker import worker
+from execute import worker
 from gui import FilaGUI
 
 # Iniciar worker
