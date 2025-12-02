@@ -45,7 +45,6 @@ class FilaGUI:
         self.listbox.delete(0, tk.END)
         for item in taskDeque:
             self.listbox.insert(tk.END, item)
-        messagebox.showwarning("LISTA ATUALIZADA COM SUCESSO!")
 
     def auto_refresh(self):
         self.refresh_list()
