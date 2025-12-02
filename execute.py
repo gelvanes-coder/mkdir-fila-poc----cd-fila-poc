@@ -14,8 +14,8 @@ def worker():
     while True:
         if taskDeque:
             task = taskDeque.popleft()
-            print(f"[WORKER] executando: {task}")
+            print(f"[EXECUTE] executando: {task}")
             time.sleep(5)
         else:
-            print("[WORKER] fila vazia")
+            print("[EXECUTE] fila vazia")
             time.sleep(6)

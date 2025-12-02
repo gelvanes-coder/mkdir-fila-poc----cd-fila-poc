@@ -3,4 +3,4 @@ from queue_store import taskDeque
 
 def add_task(task):
     taskDeque.append(task)
-    print(f"[PRODUTOR] adicionou: {task}")
+    print(f"[ADC] adicionou: {task}")
